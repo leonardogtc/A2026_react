@@ -19,6 +19,8 @@ import FamiliaMembro from "./components/basicos/FamiliaMembro";
 import TabelaProdutos from "./components/repeticao/TabelaProdutos";
 import ParOuImpar from "./components/condicional/ParOuImpar";
 import UsuarioInfo from "./components/condicional/UsuarioInfo";
+// Importa o exercício complementar de `.map()` transformado em componente React
+import Exemplo01 from "./complementares/map/Exemplo01";
 
 
 
@@ -41,6 +43,10 @@ export default () => (
 
         {/* Container `.Cards` que usa Flexbox (definido no App.css) para organizar todos os cartões lado a lado */}
         <div className="Cards">
+
+            <Card titulo="Complementar - Map Exemplo 01" color="#8E44AD">
+                <Exemplo01 />
+            </Card>
 
             <Card titulo="#09 - Renderização Condicional" color="rgba(34,222,97,1)">
                 <ParOuImpar numero={20}></ParOuImpar>
