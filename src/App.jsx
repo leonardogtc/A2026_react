@@ -21,12 +21,21 @@ import ParOuImpar from "./components/condicional/ParOuImpar";
 import UsuarioInfo from "./components/condicional/UsuarioInfo";
 // Importa o exercício complementar de `.map()` transformado em componente React
 import Exemplo01 from "./complementares/map/Exemplo01";
+import ListaDisciplinas from "./complementares/map/Exemplo05";
 
 
 
 // 4. Uma expressão JSX (semelhante ao HTML) pode ser armazenada em uma constante ou variável
 // e depois utilizada na renderização dentro de outro JSX usando chaves: `{tag}`.
 const tag = <h1>Olá React!!!</h1>;
+
+// Array de disciplinas passado como propriedade (`props`) para o componente <ListaDisciplinas /> (Exemplo05.jsx)
+const disciplinas = [
+    { id: 1, nome: "Fundamentos de React", cargaHoraria: 40 },
+    { id: 2, nome: "JavaScript Moderno", cargaHoraria: 60 },
+    { id: 3, nome: "Node.js e APIs", cargaHoraria: 50 },
+    { id: 4, nome: "HTML e CSS", cargaHoraria: 30 },
+];
 
 // 5. Cria e exporta o componente principal usando uma Arrow Function (`=>`) anônima:
 // - Por usar `export default`, não precisamos dar um nome para a função (quem importar escolhe o nome, ex.: `import App from './App'`).
@@ -43,6 +52,11 @@ export default () => (
 
         {/* Container `.Cards` que usa Flexbox (definido no App.css) para organizar todos os cartões lado a lado */}
         <div className="Cards">
+
+            <Card titulo="Complementar - Map Exemplo 05 (Disciplinas)" color="#E67E22">
+                {/* Passa o array `disciplinas` via propriedade (prop) para o componente ListaDisciplinas */}
+                <ListaDisciplinas disciplinas={disciplinas} />
+            </Card>
 
             <Card titulo="Complementar - Map Exemplo 01" color="#8E44AD">
                 <Exemplo01 />
