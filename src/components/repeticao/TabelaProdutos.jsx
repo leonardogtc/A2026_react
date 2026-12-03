@@ -31,7 +31,7 @@ export default props => {
                 //   para estilização condicional ("efeito zebrado"). Se o índice `i` for par (resto da divisão por 2 igual a 0),
                 //   aplica a classe CSS `'Par'`; se for ímpar, aplica a classe CSS `'Impar'` (ambas definidas no TabelaProdutos.css).
                 // - `key={produto.id}`: identificador único obrigatório no React ao renderizar listas para controlar atualizações.
-                <tr className={i % 2 == 0 ? 'Par' : 'Impar'} key={produto.id}>
+                <tr className={i % 2 === 0 ? 'Par' : 'Impar'} key={produto.id}>
                     <td>{produto.id}</td>
                     <td>{produto.nome}</td>
                     {/* Aplica `className="preco"` para alinhar os preços à direita conforme definido no TabelaProdutos.css */}
