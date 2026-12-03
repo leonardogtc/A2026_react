@@ -1,0 +1,29 @@
+/* Faz a tabela ocupar 100% da largura disponível dentro do cartão */
+.TabelaProdutos table {
+    width: 100%;
+}
+
+/* Estiliza as células de cabeçalho (<th>) da tabela */
+.TabelaProdutos th {
+    background-color: cyan;
+}
+
+/* Alinha à direita a coluna de preços (tanto o cabeçalho quanto os valores que usam `className="preco"`).
+   Nota: O CSS cuida apenas do visual (alinhamento, cores, fontes).
+   A formatação dos números (ponto nos milhares e vírgula nos decimais) é feita via JavaScript no TabelaProdutos.jsx. */
+.TabelaProdutos .preco {
+    text-align: right;
+    /* Adiciona um pequeno respiro à direita para o valor não ficar colado na borda da célula */
+    padding-right: 10px;
+}
+
+/* Aplica um fundo cinza bem claro (#ddd) nas linhas pares (`className="Par"`),
+   alternando com `.Impar` para criar o efeito visual "zebrado" e facilitar a leitura da tabela */
+.TabelaProdutos .Par {
+    background-color: #ddd;
+}
+
+/* Aplica um fundo cinza um pouco mais escuro (#ccc) nas linhas ímpares (`className="Impar"`) */
+.TabelaProdutos .Impar {
+    background-color: #ccc;
+}

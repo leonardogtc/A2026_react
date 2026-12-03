@@ -16,6 +16,7 @@ import Card from "./components/layout/Card";
 
 import Familia from "./components/basicos/Familia";
 import FamiliaMembro from "./components/basicos/FamiliaMembro";
+import TabelaProdutos from "./components/repeticao/TabelaProdutos";
 
 // 4. Uma expressão JSX (semelhante ao HTML) pode ser armazenada em uma constante ou variável
 // e depois utilizada na renderização dentro de outro JSX usando chaves: `{tag}`.
@@ -36,6 +37,10 @@ export default () => (
 
         {/* Container `.Cards` que usa Flexbox (definido no App.css) para organizar todos os cartões lado a lado */}
         <div className="Cards">
+
+            <Card titulo="#08 - Lista de Produtos" color="rgba(56,155,131,1">
+                <TabelaProdutos></TabelaProdutos>
+            </Card>
 
             <Card titulo="#07 - Lista de Alunos" color="rgba(26,111,232,1">
                 <ListaAlunos></ListaAlunos>
